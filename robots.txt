@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /converters/roman-numerals/
+Disallow: /games/fpv-outlaw/
+
+Sitemap: https://jmcapra.com/sitemap.xml
